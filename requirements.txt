@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+pydantic
+
+streamlit
+
+langchain
+langchain-community
+langchain-openai
+faiss-cpu
+rank-bm25
+
+sentence-transformers
+
+loguru
+pypdf
